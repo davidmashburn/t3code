@@ -1,0 +1,15 @@
+import { describe, expect, it } from "vite-plus/test";
+
+import { resolveHighlightLanguage } from "./highlightLanguage";
+
+describe("resolveHighlightLanguage", () => {
+  it.each([
+    ["src/init.luau", "lua"],
+    ["src/main.mojo", "mojo"],
+    ["src/main.🔥", "mojo"],
+    ["styles/page.xsl", "xml"],
+    ["styles/page.xslt", "xml"],
+  ])("%s highlights as %s", (path, language) => {
+    expect(resolveHighlightLanguage({ path })).toBe(language);
+  });
+});
