@@ -4,6 +4,14 @@
 
 ---
 
+## Fork features added after the November 13 relay
+
+| Feature | T3 Code commit to replay | What to preserve |
+|---------|--------------------------|------------------|
+| O `mojo-highlighting` | `2e234b68b7` on `david/upstream-plus-features` (2026-11-30) | Highlight `.mojo` and `.🔥` files and fenced `mojo` blocks. Keep Mojo in the composer language picker. |
+
+The web client and native mobile tokenizer use the same [Pierre 0.5 backport](https://github.com/davidmashburn/pierre/commit/a16c1343360f837e4e5c1e889ed78f5c83317939). Replay the package override, vendored tarball, lockfile, and generated mobile files together. When upgrading Highlights, check whether the release includes the [current-Pierre Mojo lexer](https://github.com/davidmashburn/pierre/commit/37e731c2715c36edf434a0485303ceb179d9cf10). Verify that `fn` and its function name have distinct colors and that mobile resolves both file extensions before retiring the backport.
+
 ## Current state (2026-11-13)
 
 | Item | Value |
