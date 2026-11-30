@@ -66,7 +66,7 @@
     "@legendapp/list": "catalog:",
     "@material/material-color-utilities": "0.3.0",
     "@pierre/diffs": "catalog:",
-    "@pierre/highlights": "catalog:",
+    "@pierre/highlights": "file:../../patches/pierre-highlights-0.5.0-mojo.2.tgz",
     "@react-native-ai/apple": "0.12.0",
     "@react-native-menu/menu": "^2.0.0",
     "@react-navigation/elements": "2.9.45",

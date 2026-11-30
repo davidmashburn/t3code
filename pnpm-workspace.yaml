@@ -58,7 +58,6 @@ catalog:
   "@noble/curves": 1.9.1
   "@noble/hashes": 1.8.0
   "@pierre/diffs": 1.7.0-beta.3
-  "@pierre/highlights": 0.5.0
   "@tailwindcss/node": 4.3.3
   "@tailwindcss/oxide": 4.3.3
   "@tailwindcss/vite": 4.3.3
@@ -116,6 +115,8 @@ overrides:
   "@ff-labs/fff-node": 0.11.0
   "@legendapp/list": 3.7.2
   "@pierre/diffs": 1.7.0-beta.3
+  # Single-WASM backport for mobile: https://github.com/davidmashburn/pierre/commit/619231277efd3cdb984b3cd9b1925686023f1290
+  "@pierre/highlights": file:patches/pierre-highlights-0.5.0-mojo.2.tgz
   "@react-native-ai/apple": 0.12.0
   "@react-native-menu/menu": 2.0.0
   "@react-navigation/native-stack": 7.21.0

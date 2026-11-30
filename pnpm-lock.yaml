@@ -197,9 +197,6 @@ catalogs:
     '@noble/hashes':
       specifier: 1.8.0
       version: 1.8.0
-    '@pierre/highlights':
-      specifier: 0.5.0
-      version: 0.5.0
     '@types/plist':
       specifier: 3.0.5
       version: 3.0.5
@@ -283,6 +280,7 @@ overrides:
   '@ff-labs/fff-node': 0.11.0
   '@legendapp/list': 3.7.2
   '@pierre/diffs': 1.7.0-beta.3
+  '@pierre/highlights': file:patches/pierre-highlights-0.5.0-mojo.2.tgz
   '@react-native-ai/apple': 0.12.0
   '@react-native-menu/menu': 2.0.0
   '@react-navigation/native-stack': 7.21.0
@@ -569,8 +567,8 @@ importers:
         specifier: 1.7.0-beta.3
         version: 1.7.0-beta.3(patch_hash=4a64f63a0def94c5add9d86d70560d26d6857e1f5150133862e42e1fd77bc4e8)(@shikijs/themes@4.2.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)
       '@pierre/highlights':
-        specifier: 'catalog:'
-        version: 0.5.0
+        specifier: file:../../patches/pierre-highlights-0.5.0-mojo.2.tgz
+        version: file:patches/pierre-highlights-0.5.0-mojo.2.tgz
       '@react-native-ai/apple':
         specifier: 0.12.0
         version: 0.12.0(patch_hash=2d09870c2848d185cb05b53ed823a46e12dba519324d8dd8e584e28731990f9d)(react-native@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(@react-native/metro-config@0.88.1(@babel/core@7.29.7(supports-color@8.1.1))(bufferutil@4.1.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))(@types/react@19.3.0)(bufferutil@4.1.0)(react@19.3.0)(supports-color@8.1.1)(utf-8-validate@6.0.6))
@@ -6339,8 +6337,9 @@ packages:
       react-dom:
         optional: true
 
-  '@pierre/highlights@0.5.0':
-    resolution: {integrity: sha512-G8gscrHrik3YjKd+tPTcmivJ/W0zRrtg4adVxnfX7+415+0Qplo6qUWuEX5R0UkA1fMhmE2sOSuLBMNGDtLhIw==}
+  '@pierre/highlights@file:patches/pierre-highlights-0.5.0-mojo.2.tgz':
+    resolution: {integrity: sha512-lkc/IpZB/KymHJG6K/LBW/+MGzysV/5FYmDOw6GKp5mgUVcMuG4qOkMqsiUlXCQFgF5ng8eksdKVrM5lHqRXwQ==, tarball: file:patches/pierre-highlights-0.5.0-mojo.2.tgz}
+    version: 0.5.0-mojo.2
 
   '@pierre/patches@0.0.1':
     resolution: {integrity: sha512-NycJQVQNuqmBdr7u1LsUcmkiIz1fRm9xhWZyRbm21oJYd0MVVCa45t9Lsuj5IKrTMBonxOuh4LMv+R3BpL4bmQ==}
@@ -16409,7 +16408,7 @@ snapshots:
 
   '@pierre/diffs@1.7.0-beta.3(patch_hash=4a64f63a0def94c5add9d86d70560d26d6857e1f5150133862e42e1fd77bc4e8)(@shikijs/themes@4.2.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)':
     dependencies:
-      '@pierre/highlights': 0.5.0
+      '@pierre/highlights': file:patches/pierre-highlights-0.5.0-mojo.2.tgz
       '@pierre/patches': 0.0.1
       '@pierre/theme': 2.0.0
       '@pierre/theming': 1.0.2(@pierre/theme@2.0.0)(@shikijs/themes@4.2.0)(react-dom@19.3.0(react@19.3.0))(react@19.3.0)(shiki@4.2.0)
@@ -16423,7 +16422,7 @@ snapshots:
     transitivePeerDependencies:
       - '@shikijs/themes'
 
-  '@pierre/highlights@0.5.0': {}
+  '@pierre/highlights@file:patches/pierre-highlights-0.5.0-mojo.2.tgz': {}
 
   '@pierre/patches@0.0.1': {}
 

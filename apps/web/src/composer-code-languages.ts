@@ -21,6 +21,7 @@ export const CODE_BLOCK_LANGUAGES = [
   { id: "kotlin", label: "Kotlin" },
   { id: "lua", label: "Lua" },
   { id: "markdown", label: "Markdown" },
+  { id: "mojo", label: "Mojo" },
   { id: "php", label: "PHP" },
   { id: "powershell", label: "PowerShell" },
   { id: "python", label: "Python" },
