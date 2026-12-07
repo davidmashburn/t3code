@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: transparent;
+        color: var(--foreground);
+        font-family: var(--font-sans, system-ui);
+      }
+      main {
+        display: grid;
+        gap: 12px;
+      }
+      input {
+        width: 100%;
+        accent-color: var(--primary);
+      }
+      output {
+        font-family: var(--font-mono, monospace);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <label for="value">Value</label
+      ><input id="value" type="range" min="0" max="100" value="35" /><output for="value">35</output>
+    </main>
+    <script>
+      const input = document.querySelector("input"),
+        output = document.querySelector("output");
+      input.addEventListener("input", () => (output.value = input.value));
+    </script>
+  </body>
+</html>

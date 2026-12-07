@@ -1,0 +1,7 @@
+interface:
+  display_name: "T3 Chat Embeds"
+  short_description: "Embed plots, notebook widgets, and Bygone in T3"
+  default_prompt: "Use $t3-chat-embeds to show this as a working inline widget in T3 Code."
+
+policy:
+  allow_implicit_invocation: true

@@ -40,6 +40,20 @@ brew install --cask t3-code
 yay -S t3code-bin
 ```
 
+## Agent skills
+
+| Skill                                            | Runtime                                                                                         |
+| ------------------------------------------------ | ----------------------------------------------------------------------------------------------- |
+| [Provider Usage](skills/provider-usage/SKILL.md) | Check allowance windows, reset times, and recorded token usage. The shell helper uses Node 22+. |
+| [T3 Chat Embeds](skills/t3-chat-embeds/SKILL.md) | Build and verify interactive HTML for inline display.                                           |
+
+The paired usage dashboard and inline HTML tools are available on the fork’s [integration branch](https://github.com/davidmashburn/t3code/tree/david/upstream-plus-features).
+
+```sh
+npx skills add davidmashburn/t3code --skill provider-usage
+npx skills add davidmashburn/t3code --skill t3-chat-embeds
+```
+
 ## Some notes
 
 We are very very early in this project. Expect bugs.
